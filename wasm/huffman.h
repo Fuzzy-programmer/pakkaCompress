@@ -40,10 +40,7 @@ FrequencyTable buildFrequencyTable(const uint8_t* data, size_t size);
 // build Huffman tree from frequency table
 HuffmanNode* buildHuffmanTree(const FrequencyTable& freq);
 // generate Huffman codes from tree
-void generateCodes(
-    HuffmanNode* root,
-    CodeTable& table
-);
+void generateCodes(HuffmanNode* root, CodeTable& table);
 // free tree memory
 void freeTree(HuffmanNode* root);
 
