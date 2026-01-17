@@ -4,3 +4,4 @@ wasm/*.txt
 wasm/*.huff
 .vscode/
 node_modules/*
+.next/

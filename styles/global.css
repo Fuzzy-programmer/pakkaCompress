@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+/* :root {
   --bg-main: #F7F4EF;
   --bg-card: #FFFFFF;
   --bg-subtle: #F2EDE7;
@@ -17,7 +17,7 @@
 }
 
 /* DARK THEME */
-[data-theme="dark"] {
+/* [data-theme="dark"] {
   --bg-main: #1F1A17;
   --bg-card: #2A2522;
   --bg-subtle: #3A312D;
@@ -36,4 +36,4 @@
 body {
   background-color: var(--bg-main);
   color: var(--text-normal);
-}
+} */ 
