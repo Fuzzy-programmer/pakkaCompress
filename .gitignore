@@ -1,7 +1,7 @@
-wasm/main.cpp
-wasm/huff
-wasm/*.txt
-wasm/*.huff
+cpp/main.cpp
+cpp/huff
+cpp/*.txt
+cpp/*.huff
 .vscode/
 node_modules/*
 .next/
